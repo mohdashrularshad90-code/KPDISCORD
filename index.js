@@ -7,7 +7,8 @@ const MONITORED_VOICE_CHANNELS = [
   process.env.VOICE_CHANNEL_ID2,
   process.env.VOICE_CHANNEL_ID3,
   process.env.VOICE_CHANNEL_ID4,
-  process.env.VOICE_CHANNEL_ID5
+  process.env.VOICE_CHANNEL_ID5,
+  process.env.VOICE_CHANNEL_ID6
 ];
 
 const TEXT_CHANNEL_ID = process.env.TEXT_CHANNEL_ID; // Send logs to this text channel
